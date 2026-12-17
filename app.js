@@ -5,3 +5,7 @@ function welcome() {
 }
 
 welcome();
+
+function getAppVersion() {
+    return "1.0.0";
+}
