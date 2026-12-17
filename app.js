@@ -1,4 +1,4 @@
-const appName = "XOps LMS";
+const appName = "XOps LMS changes";
 
 function welcome() {
     console.log(`Welcome to ${appName}`);
