@@ -1,4 +1,4 @@
-const appName = "Xops Platform";
+const appName = "Xops Platform for Developers";
 
 function welcome() {
     console.log(`Welcome to ${appName}`);
