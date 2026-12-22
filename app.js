@@ -16,4 +16,5 @@ function login(username, password) {
 function testbranch() {
     console.log("This is a test branch function");
     console.log("cherry picked commit 1");
+    console.log("cherry picked commit 2");
 }
