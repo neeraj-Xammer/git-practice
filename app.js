@@ -12,3 +12,7 @@ function getAppVersion() {
 function login(username, password) {
     console.log(`User ${username} logged in`);
 }
+
+function testbranch() {
+    console.log("This is a test branch function");
+}
